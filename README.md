@@ -1,5 +1,7 @@
 # Customer Churn Analysis — NexWave Telecommunications
 
+**Live Dashboard:** [customer-churn-analy.streamlit.app](https://customer-churn-analy.streamlit.app/)
+
 ![Dashboard](Executive%20Summary.png)
 
 ## Project Overview
@@ -153,4 +155,6 @@ Included cleaned dataset (`telco_churn_cleaned.csv`): 7,032 rows, 22 columns (11
 
 ## Author
 
-**Nitish**
+**Nitish Kumar**
+
+[GitHub](https://github.com/Nitish-kumar-01) · [Live App](https://customer-churn-analy.streamlit.app/)
